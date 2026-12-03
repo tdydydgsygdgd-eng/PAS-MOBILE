@@ -9,12 +9,16 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return GetMaterialApp(
-      title: "Belajar Flutter PPLG 3",
-      initialRoute: Routes.loginClone,
+      title: "Kuliner & Liga Inggris",
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
+        useMaterial3: true,
+      ),
+      initialRoute: Routes.login,
       getPages: Routes.myPages,
     );
   }
